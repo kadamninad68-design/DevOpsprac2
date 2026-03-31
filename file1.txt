@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 This is File 1
+=======
+This is File 02
+Updated File 1
+>>>>>>> dev
